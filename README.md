@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/VanshVerse/Leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/VanshVerse/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/VanshVerse/Leetcode/tree/master/0035-search-insert-position) |
+| [0046-permutations](https://github.com/VanshVerse/Leetcode/tree/master/0046-permutations) |
 | [0066-plus-one](https://github.com/VanshVerse/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/VanshVerse/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/VanshVerse/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -242,4 +243,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/VanshVerse/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/VanshVerse/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/VanshVerse/Leetcode/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
